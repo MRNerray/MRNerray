@@ -1,4 +1,5 @@
-en: # Hi, I'm MRNerray 👋
+en:
+# Hi, I'm MRNerray 👋
 
 Developer and creator of **Critica**. I build local-first apps: your data stays on your machine — no cloud, no subscriptions.
 
@@ -18,7 +19,8 @@ A local password manager: one encrypted vault on your computer, no accounts, no 
 - VK Video: https://vkvideo.ru/@club244495332
 - MAX: https://max.ru/join/L11YEkfwF6BXE8D17MwyvMmBgjnSTQRrNBbBO6kBYpw
 
-ru: # Привет, я MRNerray 👋
+ru:
+# Привет, я MRNerray 👋
 
 Разработчик, автор проекта **Critica**. Делаю приложения, которые работают локально: данные остаются у пользователя, никаких облаков и подписок.
 
